@@ -1,0 +1,7 @@
+TIENDA DE TENIS - PROYECTO ESCOLAR
+
+1. Abre la carpeta TIENDA_TENIS en Visual Studio Code.
+2. Abre index.html en el navegador (recomendado: usar la extension Live Server).
+3. El nombre TU MARCA es provisional y se cambiara cuando se defina el nombre comercial.
+4. Las imagenes de ejemplo se cargan desde Unsplash, por lo que se requiere internet para verlas.
+5. Los enlaces a catalogo, carrito, login y otras paginas son rutas preparadas para las siguientes etapas.

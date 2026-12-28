@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encuentra tus tenis favoritos en nuestra tienda multimarca.">
+    <title>Tienda de Tenis | Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/inicio.js" defer></script>
+</head>
+<body>
+    <div class="barra-anuncio">
+        Envío gratis en compras mayores a $1,500 MXN
+    </div>
+
+    <header class="encabezado">
+        <a class="logo" href="index.html" aria-label="Ir al inicio">
+            <span class="logo-icono">S</span>
+            <span class="logo-texto">TU MARCA</span>
+        </a>
+
+        <button class="boton-menu" id="botonMenu" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navegacion" id="navegacion">
+            <a class="enlace-activo" href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <form class="buscador" id="formularioBusqueda" role="search">
+                <input type="search" id="campoBusqueda" placeholder="Buscar tenis..." aria-label="Buscar tenis">
+                <button type="submit" aria-label="Buscar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </button>
+            </form>
+            <a class="icono-enlace" href="login.html" aria-label="Mi cuenta" title="Mi cuenta">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="8" r="4"></circle>
+                    <path d="M4 21c.7-4.1 3.5-6.2 8-6.2s7.3 2.1 8 6.2"></path>
+                </svg>
+            </a>
+            <a class="icono-enlace carrito-enlace" href="carrito.html" aria-label="Carrito" title="Carrito">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+                    <circle cx="10" cy="20" r="1.3"></circle>
+                    <circle cx="18" cy="20" r="1.3"></circle>
+                </svg>
+                <span class="contador-carrito" id="contadorCarrito">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-contenido">
+                <span class="etiqueta">NUEVA TEMPORADA</span>
+                <h1>Encuentra tu estilo.<br><span>Da el siguiente paso.</span></h1>
+                <p>Descubre tenis deportivos y urbanos de tus marcas favoritas. Elige el par que va contigo.</p>
+                <a class="boton boton-oscuro" href="catalogo.html">Explorar colección <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-imagen" role="img" aria-label="Tenis deportivos en exhibición"></div>
+            <div class="hero-decoracion">MOVE<br>YOUR<br>WAY</div>
+        </section>
+
+        <section class="beneficios">
+            <article class="beneficio">
+                <span class="beneficio-icono">↗</span>
+                <div><h3>Estilo para todos</h3><p>Modelos deportivos y urbanos</p></div>
+            </article>
+            <article class="beneficio">
+                <span class="beneficio-icono">◇</span>
+                <div><h3>Compra sencilla</h3><p>Elige tus favoritos fácilmente</p></div>
+            </article>
+            <article class="beneficio">
+                <span class="beneficio-icono">✓</span>
+                <div><h3>Compra simulada</h3><p>Proyecto escolar demostrativo</p></div>
+            </article>
+        </section>
+
+        <section class="seccion categorias-seccion">
+            <div class="encabezado-seccion">
+                <div>
+                    <span class="subtitulo">ENCUENTRA LO QUE BUSCAS</span>
+                    <h2>Explora por categoría</h2>
+                </div>
+                <a class="enlace-mas" href="catalogo.html">Ver catálogo <span>→</span></a>
+            </div>
+            <div class="rejilla-categorias">
+                <a class="categoria categoria-hombre" href="catalogo.html?categoria=hombre">
+                    <div><span>COLECCIÓN</span><h3>Hombre</h3><span class="categoria-flecha">Explorar →</span></div>
+                </a>
+                <a class="categoria categoria-mujer" href="catalogo.html?categoria=mujer">
+                    <div><span>COLECCIÓN</span><h3>Mujer</h3><span class="categoria-flecha">Explorar →</span></div>
+                </a>
+                <a class="categoria categoria-deportivo" href="catalogo.html?categoria=deportivo">
+                    <div><span>MUÉVETE A TU RITMO</span><h3>Deportivos</h3><span class="categoria-flecha">Explorar →</span></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="seccion productos-seccion">
+            <div class="encabezado-seccion">
+                <div>
+                    <span class="subtitulo">SELECCIÓN DE LA TIENDA</span>
+                    <h2>Productos destacados</h2>
+                </div>
+                <a class="enlace-mas" href="catalogo.html">Ver todos <span>→</span></a>
+            </div>
+
+            <p class="mensaje-busqueda" id="mensajeBusqueda" aria-live="polite"></p>
+
+            <div class="rejilla-productos" id="rejillaProductos">
+                <article class="producto" data-nombre="Tenis Air Motion" data-marca="Nike" data-categoria="deportivo">
+                    <a class="producto-imagen" href="producto.html?id=101">
+                        <span class="etiqueta-producto">DESTACADO</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Tenis deportivo rojo">
+                    </a>
+                    <div class="producto-info">
+                        <span class="marca-producto">NIKE</span>
+                        <h3><a href="producto.html?id=101">Tenis Air Motion</a></h3>
+                        <div class="producto-pie"><strong>$1,899.00</strong><a href="producto.html?id=101" aria-label="Ver Tenis Air Motion">＋</a></div>
+                    </div>
+                </article>
+
+                <article class="producto" data-nombre="Tenis Street Classic" data-marca="Adidas" data-categoria="urbano">
+                    <a class="producto-imagen" href="producto.html?id=102">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85" alt="Tenis urbano">
+                    </a>
+                    <div class="producto-info">
+                        <span class="marca-producto">ADIDAS</span>
+                        <h3><a href="producto.html?id=102">Tenis Street Classic</a></h3>
+                        <div class="producto-pie"><strong>$1,599.00</strong><a href="producto.html?id=102" aria-label="Ver Tenis Street Classic">＋</a></div>
+                    </div>
+                </article>
+
+                <article class="producto" data-nombre="Tenis Run Flex" data-marca="Puma" data-categoria="deportivo">
+                    <a class="producto-imagen" href="producto.html?id=103">
+                        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85" alt="Tenis deportivo blanco">
+                    </a>
+                    <div class="producto-info">
+                        <span class="marca-producto">PUMA</span>
+                        <h3><a href="producto.html?id=103">Tenis Run Flex</a></h3>
+                        <div class="producto-pie"><strong>$1,349.00</strong><a href="producto.html?id=103" aria-label="Ver Tenis Run Flex">＋</a></div>
+                    </div>
+                </article>
+
+                <article class="producto" data-nombre="Tenis Urban Wave" data-marca="Reebok" data-categoria="urbano">
+                    <a class="producto-imagen" href="producto.html?id=104">
+                        <img src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=85" alt="Tenis casual">
+                    </a>
+                    <div class="producto-info">
+                        <span class="marca-producto">REEBOK</span>
+                        <h3><a href="producto.html?id=104">Tenis Urban Wave</a></h3>
+                        <div class="producto-pie"><strong>$1,499.00</strong><a href="producto.html?id=104" aria-label="Ver Tenis Urban Wave">＋</a></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="banner-oferta">
+            <div>
+                <span class="subtitulo">ES MOMENTO DE RENOVARTE</span>
+                <h2>Tu próximo par<br>te está esperando.</h2>
+                <p>Encuentra nuevos modelos y dale un toque diferente a cada paso.</p>
+                <a class="boton boton-oscuro" href="catalogo.html?categoria=ofertas">Descubrir ofertas</a>
+            </div>
+            <div class="oferta-grafico" aria-hidden="true"><span>NEW<br>DROP</span></div>
+        </section>
+
+        <section class="seccion razones-seccion">
+            <div class="encabezado-seccion centrado">
+                <span class="subtitulo">UNA EXPERIENCIA DIFERENTE</span>
+                <h2>¿Por qué elegir nuestra tienda?</h2>
+            </div>
+            <div class="rejilla-razones">
+                <article><span>01</span><h3>Variedad de marcas</h3><p>Encuentra diferentes estilos y modelos en un mismo lugar.</p></article>
+                <article><span>02</span><h3>Estilo y comodidad</h3><p>Opciones para tus actividades y para tu día a día.</p></article>
+                <article><span>03</span><h3>Fácil de explorar</h3><p>Consulta productos y conoce sus características.</p></article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="pie-superior">
+            <div class="pie-marca">
+                <a class="logo logo-pie" href="index.html"><span class="logo-icono">S</span><span class="logo-texto">TU MARCA</span></a>
+                <p>Encuentra el estilo que te mueve.</p>
+            </div>
+            <div><h3>Explorar</h3><a href="catalogo.html">Catálogo</a><a href="catalogo.html?categoria=hombre">Hombre</a><a href="catalogo.html?categoria=mujer">Mujer</a></div>
+            <div><h3>Ayuda</h3><a href="contacto.html">Contacto</a><a href="pedidos.html">Seguimiento de pedidos</a><a href="nosotros.html">Nosotros</a></div>
+            <div><h3>Mi cuenta</h3><a href="login.html">Iniciar sesión</a><a href="registro.html">Crear cuenta</a><a href="carrito.html">Mi carrito</a></div>
+        </div>
+        <div class="pie-inferior"><span>© <span id="anioActual"></span> TU MARCA. Proyecto escolar.</span><span>HTML · CSS · JavaScript</span></div>
+    </footer>
+</body>
+</html>
