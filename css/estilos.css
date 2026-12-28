@@ -48,20 +48,19 @@ button, input { font: inherit; }
     backdrop-filter: blur(12px);
 }
 
-.logo { display: inline-flex; align-items: center; gap: 9px; flex-shrink: 0; }
-.logo-icono {
-    display: grid;
-    place-items: center;
-    width: 37px;
-    height: 37px;
-    color: var(--azul);
-    background: var(--celeste);
-    border-radius: 11px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 22px;
-    font-weight: 800;
-    transform: skew(-7deg);
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
 }
+
+.logo img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
 .logo-texto {
     color: var(--azul);
     font-family: 'Montserrat', sans-serif;
@@ -361,4 +360,219 @@ button, input { font: inherit; }
     .pie-pagina { padding-right: 6%; padding-left: 6%; }
     .pie-superior { gap: 22px 15px; }
     .pie-inferior { flex-direction: column; }
+}
+
+/* ========================================
+        CATALOGO DE PRODUCTOS
+======================================== */
+
+.catalogo-hero {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.catalogo-hero span {
+    color: var(--celeste);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.catalogo-hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.catalogo-hero p {
+    color: #dceaf2;
+    font-size: 16px;
+}
+
+.seccion-catalogo {
+    max-width: 1250px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+.encabezado-catalogo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.encabezado-catalogo h2 {
+    color: var(--azul);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.encabezado-catalogo p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* FILTROS */
+
+.filtros-catalogo {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+    padding: 22px;
+    background: var(--celeste-claro);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-filtro label {
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.campo-filtro input,
+.campo-filtro select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 7px;
+    background: white;
+    color: var(--texto);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo-filtro input:focus,
+.campo-filtro select:focus {
+    border-color: var(--celeste-oscuro);
+}
+
+.boton-limpiar {
+    padding: 12px 16px;
+    background: var(--azul);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.boton-limpiar:hover {
+    background: var(--celeste-oscuro);
+}
+
+/* PRODUCTOS */
+
+#rejilla-catalogo {
+    margin-top: 25px;
+}
+
+.etiqueta-oferta {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: #e84949;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.producto-imagen {
+    position: relative;
+    overflow: hidden;
+}
+
+.producto-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.boton-producto {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: var(--azul);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-producto:hover {
+    background: var(--celeste-oscuro);
+}
+
+.sin-productos {
+    text-align: center;
+    padding: 45px 15px;
+    color: var(--gris);
+    font-size: 16px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+
+    .filtros-catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .boton-limpiar {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 780px) {
+
+    .catalogo-hero {
+        padding: 45px 20px;
+    }
+
+    .catalogo-hero h1 {
+        font-size: 29px;
+    }
+
+    .seccion-catalogo {
+        padding: 35px 18px;
+    }
+
+    .filtros-catalogo {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .catalogo-hero h1 {
+        font-size: 25px;
+    }
+
+    .encabezado-catalogo h2 {
+        font-size: 23px;
+    }
+
 }

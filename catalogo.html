@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/catalogo.js" defer></script>
+</head>
+<body>
+
+    <div class="barra-anuncio">
+        <p>ROYAL SNEAKERS | Encuentra tu estilo</p>
+    </div>
+
+    <header class="encabezado">
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html" class="activo">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="index.html#nosotros">Nosotros</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="cuenta.html" class="icono-accion">Mi cuenta</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalogo-hero">
+            <span>COLECCIÓN ROYAL SNEAKERS</span>
+            <h1>Encuentra tus próximos tenis</h1>
+            <p>Explora nuestra colección y encuentra el estilo perfecto para ti.</p>
+        </section>
+
+        <section class="seccion-catalogo">
+
+            <div class="encabezado-catalogo">
+                <div>
+                    <h2>Nuestros tenis</h2>
+                    <p id="cantidad-productos">Mostrando productos</p>
+                </div>
+            </div>
+
+            <div class="filtros-catalogo">
+
+                <div class="campo-filtro">
+                    <label for="buscar-producto">Buscar tenis</label>
+                    <input
+                        type="text"
+                        id="buscar-producto"
+                        placeholder="Nombre o marca..."
+                    >
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtro-categoria">Categoría</label>
+                    <select id="filtro-categoria">
+                        <option value="todas">Todas</option>
+                        <option value="hombre">Hombre</option>
+                        <option value="mujer">Mujer</option>
+                        <option value="deportivo">Deportivo</option>
+                        <option value="urbano">Urbano</option>
+                        <option value="ofertas">Ofertas</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="filtro-marca">Marca</label>
+                    <select id="filtro-marca">
+                        <option value="todas">Todas las marcas</option>
+                        <option value="nike">Nike</option>
+                        <option value="adidas">Adidas</option>
+                        <option value="puma">Puma</option>
+                        <option value="reebok">Reebok</option>
+                    </select>
+                </div>
+
+                <div class="campo-filtro">
+                    <label for="orden-productos">Ordenar por</label>
+                    <select id="orden-productos">
+                        <option value="destacados">Destacados</option>
+                        <option value="menor">Menor precio</option>
+                        <option value="mayor">Mayor precio</option>
+                        <option value="nombre">Nombre A-Z</option>
+                    </select>
+                </div>
+
+                <button id="limpiar-filtros" class="boton-limpiar">
+                    Limpiar filtros
+                </button>
+
+            </div>
+
+            <div class="rejilla-productos" id="rejilla-catalogo">
+
+            </div>
+
+            <p id="sin-productos" class="sin-productos" hidden>
+                No se encontraron productos con esos criterios.
+            </p>
+
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="pie-inferior">
+            <p>© <span id="anio-actual"></span> ROYAL SNEAKERS. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
