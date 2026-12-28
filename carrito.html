@@ -12,32 +12,33 @@
 <body>
 
     <!-- ENCABEZADO -->
+    <div class="barra-anuncio">
+        <p>ROYAL SNEAKERS | Encuentra tu estilo</p>
+    </div>
+    
     <header class="encabezado">
-        <div class="contenedor encabezado-contenido">
-
-            <a class="logo" href="index.html">
-                <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+        
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="index.html#nosotros">Nosotros</a>
+        </nav>
+        
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="cuenta.html" class="icono-accion">Mi cuenta</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
             </a>
-
-            <nav class="navegacion" id="navegacion">
-                <a href="index.html">Inicio</a>
-                <a href="catalogo.html">Catálogo</a>
-                <a href="index.html#nosotros">Nosotros</a>
-            </nav>
-
-            <div class="acciones-encabezado">
-                <a class="icono-enlace carrito-enlace" href="carrito.html" aria-label="Carrito">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L21 8H6"></path>
-                        <circle cx="10" cy="20" r="1.3"></circle>
-                        <circle cx="18" cy="20" r="1.3"></circle>
-                    </svg>
-                    <span class="contador-carrito" id="contadorCarrito">0</span>
-                </a>
-            </div>
-
         </div>
     </header>
+
 
     <!-- CONTENIDO PRINCIPAL -->
     <main class="contenedor pagina-carrito">

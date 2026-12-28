@@ -193,7 +193,10 @@ function AgregarCarrito(IdProducto) {
         Carrito.push({
             id: Producto.id,
             nombre: Producto.nombre,
+            marca: Producto.marca,
             precio: Producto.precio,
+            imagen: Producto.imagen,
+            talla: "Sin seleccionar",
             cantidad: 1
         });
     }

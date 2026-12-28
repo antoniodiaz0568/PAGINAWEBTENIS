@@ -250,6 +250,7 @@ document.getElementById("agregar-carrito").addEventListener("click", () => {
             nombre: Producto.nombre,
             marca: Producto.marca,
             precio: Producto.precio,
+            imagen: Producto.imagenes[0],
             talla: TallaSeleccionada,
             cantidad: Cantidad
         });
