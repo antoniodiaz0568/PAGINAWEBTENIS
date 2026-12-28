@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/producto.js" defer></script>
+</head>
+<body>
+
+    <div class="barra-anuncio">
+        <p>ROYAL SNEAKERS | Encuentra tu estilo</p>
+    </div>
+
+    <header class="encabezado">
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="index.html#nosotros">Nosotros</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="cuenta.html" class="icono-accion">Mi cuenta</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-producto">
+
+        <div class="ruta-producto">
+            <a href="index.html">Inicio</a>
+            <span>/</span>
+            <a href="catalogo.html">Tenis</a>
+            <span>/</span>
+            <span id="nombre-ruta">Producto</span>
+        </div>
+
+        <section class="detalle-producto">
+
+            <div class="galeria-producto">
+
+                <div class="imagen-principal">
+                    <img id="imagen-principal" src="" alt="Imagen del producto">
+                </div>
+
+                <div class="miniaturas-producto" id="miniaturas-producto">
+                </div>
+
+            </div>
+
+            <div class="informacion-producto">
+
+                <span id="marca-producto" class="marca-detalle"></span>
+
+                <h1 id="nombre-producto"></h1>
+
+                <p id="precio-producto" class="precio-detalle"></p>
+
+                <div class="separador-producto"></div>
+
+                <p class="descripcion-titulo">Descripción</p>
+
+                <p id="descripcion-producto" class="descripcion-detalle"></p>
+
+                <div class="separador-producto"></div>
+
+                <div class="selector-talla">
+
+                    <label for="talla-producto">Selecciona tu talla</label>
+
+                    <div class="opciones-tallas" id="opciones-tallas">
+                    </div>
+
+                    <p id="mensaje-talla" class="mensaje-talla">
+                        Selecciona una talla para continuar.
+                    </p>
+
+                </div>
+
+                <div class="selector-cantidad">
+
+                    <label>Cantidad</label>
+
+                    <div class="control-cantidad">
+                        <button type="button" id="restar-cantidad">−</button>
+                        <input type="number" id="cantidad-producto" value="1" min="1" max="10">
+                        <button type="button" id="sumar-cantidad">+</button>
+                    </div>
+
+                </div>
+
+                <button type="button" id="agregar-carrito" class="boton-agregar-detalle">
+                    AGREGAR AL CARRITO
+                </button>
+
+                <p id="mensaje-carrito" class="mensaje-carrito"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="pie-inferior">
+            <p>© <span id="anio-actual"></span> ROYAL SNEAKERS. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

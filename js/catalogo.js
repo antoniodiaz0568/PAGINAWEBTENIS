@@ -156,8 +156,9 @@ function MostrarProductos() {
                         })}
                     </p>
 
-                    <button class="boton-producto" onclick="AgregarCarrito(${Producto.id})">
-                        Agregar al carrito
+                    <button class="boton-producto"
+                        onclick="window.location.href='producto.html?id=${Producto.id}'">
+                        Ver detalles
                     </button>
 
                 </div>
