@@ -20,23 +20,15 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     function actualizarContadorCarrito() {
-        let carrito = [];
+        const Carrito = JSON.parse(localStorage.getItem("Carrito")) || [];
 
-        try {
-            carrito = JSON.parse(localStorage.getItem("carrito")) || [];
-        } catch (error) {
-            carrito = [];
-        }
+        const Total = Carrito.reduce(
+            (Suma, Producto) => Suma + Producto.cantidad,
+            0
+        );
 
-        const cantidad = carrito.reduce(function (total, producto) {
-            return total + Number(producto.cantidad || 0);
-        }, 0);
-
-        if (contadorCarrito) {
-            contadorCarrito.textContent = cantidad;
-        }
+        contadorCarrito.textContent = Total;
     }
-
     actualizarContadorCarrito();
 
     if (formularioBusqueda && campoBusqueda && rejillaProductos) {
