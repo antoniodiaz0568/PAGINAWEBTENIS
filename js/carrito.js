@@ -2,7 +2,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     const productosCarrito = document.getElementById("productos-carrito");
-    const contadorCarrito = document.getElementById("contador-Carrito");
+    const contadorCarrito = document.getElementById("contador-carrito");
     const cantidadResumen = document.getElementById("cantidad-resumen");
     const subtotalCarrito = document.getElementById("subtotal-carrito");
     const totalCarrito = document.getElementById("total-carrito");
