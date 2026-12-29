@@ -2,7 +2,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     const productosCarrito = document.getElementById("productos-carrito");
-    const contadorCarrito = document.getElementById("contadorCarrito");
+    const contadorCarrito = document.getElementById("contador-Carrito");
     const cantidadResumen = document.getElementById("cantidad-resumen");
     const subtotalCarrito = document.getElementById("subtotal-carrito");
     const totalCarrito = document.getElementById("total-carrito");
@@ -56,7 +56,11 @@ document.addEventListener("DOMContentLoaded", function () {
                     <div class="informacion-producto-carrito">
 
                         <div class="imagen-carrito">
-                            <img src="${Producto.imagen || ""}" alt="${Producto.nombre}">
+                            <img
+                                src="${Producto.imagen || "img/sin-imagen.png"}"
+                                alt="${Producto.nombre}"
+                                onerror="this.src='img/sin-imagen.png'"
+                            >
                         </div>
 
                         <div class="datos-producto-carrito">
