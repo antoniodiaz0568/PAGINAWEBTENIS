@@ -149,13 +149,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     botonComprar.addEventListener("click", function () {
-
+        
         if (Carrito.length === 0) {
             alert("Tu carrito está vacío.");
         } else {
-            alert("¡Perfecto! Vamos a continuar con tu compra.");
+            window.location.href = "compra.html";
         }
-
+    
     });
 
     ActualizarCarrito();

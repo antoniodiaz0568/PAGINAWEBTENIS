@@ -1,0 +1,192 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar compra | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/usuario.js"></script>
+</head>
+
+<body>
+
+    <div class="barra-anuncio">
+        <p>ROYAL SNEAKERS | Encuentra tu estilo</p>
+    </div>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+            <a href="index.html#nosotros">Nosotros</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="login.html" class="icono-accion" id="enlace-cuenta">Iniciar sesión</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="pagina-compra">
+
+        <div class="titulo-pagina-compra">
+            <h1>Finalizar compra</h1>
+            <p>Completa tus datos para realizar tu pedido.</p>
+        </div>
+
+        <div class="contenido-compra">
+
+            <section class="formulario-compra">
+
+                <form id="formulario-compra">
+
+                    <div class="seccion-formulario-compra">
+
+                        <h2>1. Datos personales</h2>
+
+                        <div class="campos-compra">
+
+                            <div class="campo-compra">
+                                <label for="nombre-cliente">Nombre completo</label>
+                                <input type="text" id="nombre-cliente" required>
+                            </div>
+
+                            <div class="campo-compra">
+                                <label for="correo-cliente">Correo electrónico</label>
+                                <input type="email" id="correo-cliente" required>
+                            </div>
+
+                            <div class="campo-compra">
+                                <label for="telefono-cliente">Teléfono</label>
+                                <input type="tel" id="telefono-cliente" required>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="seccion-formulario-compra">
+
+                        <h2>2. Dirección de entrega</h2>
+
+                        <div class="campos-compra">
+
+                            <div class="campo-compra">
+                                <label for="calle-cliente">Calle y número</label>
+                                <input type="text" id="calle-cliente" required>
+                            </div>
+
+                            <div class="campo-compra">
+                                <label for="colonia-cliente">Colonia</label>
+                                <input type="text" id="colonia-cliente" required>
+                            </div>
+
+                            <div class="campo-compra">
+                                <label for="ciudad-cliente">Ciudad</label>
+                                <input type="text" id="ciudad-cliente" required>
+                            </div>
+
+                            <div class="campo-compra">
+                                <label for="codigo-postal">Código postal</label>
+                                <input type="text" id="codigo-postal" maxlength="5" required>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="seccion-formulario-compra">
+
+                        <h2>3. Método de pago</h2>
+
+                        <div class="opciones-pago">
+
+                            <label>
+                                <input type="radio" name="metodo-pago" value="Tarjeta" required>
+                                Tarjeta de crédito o débito
+                            </label>
+
+                            <label>
+                                <input type="radio" name="metodo-pago" value="Transferencia">
+                                Transferencia bancaria
+                            </label>
+
+                            <label>
+                                <input type="radio" name="metodo-pago" value="Efectivo">
+                                Pago en efectivo
+                            </label>
+
+                        </div>
+
+                        <p class="aviso-pago">
+                            Esta tienda utiliza métodos de pago simulados.
+                            No se realizará ningún cargo real.
+                        </p>
+
+                    </div>
+
+                    <button type="submit" class="boton-comprar">
+                        Confirmar pedido
+                    </button>
+
+                </form>
+
+            </section>
+
+            <aside class="resumen-compra">
+
+                <h2>Resumen de tu pedido</h2>
+
+                <div id="productos-resumen-compra"></div>
+
+                <div class="detalle-resumen">
+                    <span>Productos:</span>
+                    <strong id="cantidad-compra">0</strong>
+                </div>
+
+                <div class="detalle-resumen">
+                    <span>Subtotal:</span>
+                    <strong id="subtotal-compra">$0.00</strong>
+                </div>
+
+                <div class="detalle-resumen">
+                    <span>Envío:</span>
+                    <strong>Gratis</strong>
+                </div>
+
+                <div class="total-carrito">
+                    <span>Total:</span>
+                    <strong id="total-compra">$0.00</strong>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/compra.js"></script>
+
+</body>
+
+</html>
+```

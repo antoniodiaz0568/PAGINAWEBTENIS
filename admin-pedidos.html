@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrar pedidos | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="contenedor-admin-pedidos">
+
+        <section class="banner-mi-cuenta">
+
+            <div>
+                <h1>Administración de pedidos</h1>
+                <p>Consulta y administra las compras de Royal Sneakers.</p>
+            </div>
+
+        </section>
+
+        <section class="resumen-admin-pedidos">
+
+            <div class="tarjeta-resumen-admin">
+                <h3>Total de pedidos</h3>
+                <p id="total-pedidos">0</p>
+            </div>
+
+            <div class="tarjeta-resumen-admin">
+                <h3>Por confirmar</h3>
+                <p id="pedidos-recibidos">0</p>
+            </div>
+
+            <div class="tarjeta-resumen-admin">
+                <h3>En preparación</h3>
+                <p id="pedidos-preparacion">0</p>
+            </div>
+
+            <div class="tarjeta-resumen-admin">
+                <h3>Enviados</h3>
+                <p id="pedidos-enviados">0</p>
+            </div>
+
+        </section>
+
+        <section class="lista-admin-pedidos">
+
+            <div class="encabezado-admin-pedidos">
+                <h2>Pedidos registrados</h2>
+            </div>
+
+            <div id="contenedor-pedidos-admin">
+
+                <p class="mensaje-vacio">
+                    Cargando pedidos...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script src="js/admin-pedidos.js"></script>
+
+</body>
+</html>

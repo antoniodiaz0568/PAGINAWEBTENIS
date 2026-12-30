@@ -7,6 +7,7 @@
     <title>Catálogo | ROYAL SNEAKERS</title>
     <link rel="stylesheet" href="css/estilos.css">
     <script src="js/catalogo.js" defer></script>
+    <script src="js/usuario.js"></script>
 </head>
 <body>
 
@@ -25,12 +26,13 @@
             <a href="catalogo.html?categoria=hombre">Hombre</a>
             <a href="catalogo.html?categoria=mujer">Mujer</a>
             <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
             <a href="index.html#nosotros">Nosotros</a>
         </nav>
 
         <div class="acciones-encabezado">
             <a href="catalogo.html" class="icono-accion">Buscar</a>
-            <a href="cuenta.html" class="icono-accion">Mi cuenta</a>
+            <a href="login.html" class="icono-accion" id="enlace-cuenta">Iniciar sesión</a>
             <a href="carrito.html" class="icono-accion">
                 Carrito (<span id="contador-carrito">0</span>)
             </a>
@@ -119,6 +121,9 @@
             <p>© <span id="anio-actual"></span> ROYAL SNEAKERS. Todos los derechos reservados.</p>
         </div>
     </footer>
+
+    <script src="js/productos.js"></script>
+    <script src="js/catalogo.js"></script>
 
 </body>
 </html>

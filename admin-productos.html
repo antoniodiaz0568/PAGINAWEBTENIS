@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrar productos | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+            <a href="admin-pedidos.html">Administrar pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="contenedor-admin-pedidos">
+
+        <section class="banner-mi-cuenta">
+
+            <div>
+                <h1>Administración de productos</h1>
+                <p>Agrega, modifica y administra el catálogo de Royal Sneakers.</p>
+            </div>
+
+        </section>
+
+        <section class="lista-admin-pedidos">
+
+            <div class="encabezado-admin-pedidos">
+                <h2>Productos registrados</h2>
+            </div>
+
+            <div class="acciones-admin-productos">
+                <button type="button" id="nuevo-producto">
+                    + Agregar nuevo producto
+                </button>
+            </div>
+
+            <div id="formulario-admin-producto" style="display: none;">
+
+                <h2 id="titulo-formulario-producto">Nuevo producto</h2>
+
+                <form id="form-producto">
+
+                    <input type="hidden" id="producto-id">
+
+                    <label for="producto-nombre">Nombre del producto</label>
+                    <input type="text" id="producto-nombre" required>
+
+                    <label for="producto-marca">Marca</label>
+                    <select id="producto-marca" required>
+                        <option value="">Selecciona una marca</option>
+                        <option value="Nike">Nike</option>
+                        <option value="Adidas">Adidas</option>
+                        <option value="Puma">Puma</option>
+                        <option value="Reebok">Reebok</option>
+                    </select>
+
+                    <label for="producto-precio">Precio</label>
+                    <input type="number" id="producto-precio" min="1" step="0.01" required>
+
+                    <label for="producto-categoria">Categoría</label>
+                    <select id="producto-categoria" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="deportivo">Deportivo</option>
+                        <option value="urbano">Urbano</option>
+                    </select>
+
+                    <label for="producto-genero">Género</label>
+                    <select id="producto-genero" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="hombre">Hombre</option>
+                        <option value="mujer">Mujer</option>
+                    </select>
+
+                    <label for="producto-descripcion">Descripción</label>
+                    <textarea id="producto-descripcion" rows="4" required></textarea>
+
+                    <div class="grupo-imagenes-producto">
+
+                        <label>Imágenes del producto</label>
+
+                        <div id="contenedor-imagenes-producto">
+
+                            <div class="campo-imagen-producto">
+
+                                <input
+                                    type="url"
+                                    class="producto-imagen"
+                                    placeholder="URL de la imagen 1"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    class="eliminar-imagen"
+                                    disabled
+                                >
+                                    Quitar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            id="agregar-imagen"
+                        >
+                            + Agregar imagen
+                        </button>
+
+                        <small id="mensaje-imagenes">
+                            Puedes agregar entre 1 y 5 imágenes.
+                        </small>
+
+                    </div>
+
+                    <div class="botones-formulario-producto">
+
+                        <button type="submit" id="guardar-producto">
+                            Guardar producto
+                        </button>
+
+                        <button type="button" id="cancelar-producto">
+                            Cancelar
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <div id="contenedor-admin-productos">
+                <p class="mensaje-vacio">Cargando productos...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script src="js/productos.js"></script>
+    <script src="js/admin-productos.js"></script>
+
+</body>
+</html>

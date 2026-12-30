@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="pagina-nosotros">
+
+        <section class="banner-nosotros">
+            <div class="contenido-banner-nosotros">
+                <span>CONOCE NUESTRA MARCA</span>
+                <h1>Somos ROYAL SNEAKERS</h1>
+                <p>
+                    Más que tenis, una forma de expresar tu estilo,
+                    personalidad y pasión por caminar hacia adelante.
+                </p>
+            </div>
+        </section>
+
+        <section class="contenido-nosotros">
+
+            <div class="bloque-nosotros">
+                <div class="texto-nosotros">
+                    <span class="etiqueta-nosotros">NUESTRA HISTORIA</span>
+                    <h2>¿Quiénes somos?</h2>
+                    <p>
+                        ROYAL SNEAKERS es una tienda multimarca dedicada
+                        a la venta de tenis deportivos y urbanos. Nuestro
+                        objetivo es ofrecer diferentes estilos para que
+                        cada persona encuentre el calzado que se adapte
+                        a sus gustos y necesidades.
+                    </p>
+                    <p>
+                        Trabajamos con marcas reconocidas como Nike,
+                        Adidas, Puma y Reebok, ofreciendo variedad,
+                        comodidad y estilo en un solo lugar.
+                    </p>
+                </div>
+
+                <div class="imagen-nosotros">
+                    <img src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?w=900"
+                        alt="Colección de tenis deportivos">
+                </div>
+            </div>
+
+            <div class="bloque-mision-vision">
+
+                <article class="tarjeta-nosotros">
+                    <div class="icono-nosotros">🎯</div>
+                    <h2>Nuestra misión</h2>
+                    <p>
+                        Ofrecer tenis de diferentes marcas y estilos,
+                        brindando una experiencia de compra sencilla,
+                        accesible y satisfactoria para nuestros clientes.
+                    </p>
+                </article>
+
+                <article class="tarjeta-nosotros">
+                    <div class="icono-nosotros">👑</div>
+                    <h2>Nuestra visión</h2>
+                    <p>
+                        Ser una tienda reconocida por su variedad de
+                        productos, atención al cliente y compromiso
+                        con la moda deportiva y urbana.
+                    </p>
+                </article>
+
+            </div>
+
+            <section class="valores-nosotros">
+
+                <span class="etiqueta-nosotros">LO QUE NOS REPRESENTA</span>
+                <h2>Nuestros valores</h2>
+
+                <div class="rejilla-valores">
+
+                    <article class="valor-nosotros">
+                        <h3>Calidad</h3>
+                        <p>Buscamos ofrecer productos que destaquen por su calidad y diseño.</p>
+                    </article>
+
+                    <article class="valor-nosotros">
+                        <h3>Confianza</h3>
+                        <p>Queremos brindar seguridad y transparencia en cada compra.</p>
+                    </article>
+
+                    <article class="valor-nosotros">
+                        <h3>Compromiso</h3>
+                        <p>Nos esforzamos por ofrecer una buena experiencia a nuestros clientes.</p>
+                    </article>
+
+                    <article class="valor-nosotros">
+                        <h3>Estilo</h3>
+                        <p>Creemos que cada persona merece encontrar un estilo propio.</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <section class="elegir-nosotros">
+                <h2>¿Por qué elegir ROYAL SNEAKERS?</h2>
+                <p>
+                    Porque reunimos diferentes marcas, estilos deportivos
+                    y urbanos en un mismo lugar para que encuentres los
+                    tenis ideales para cada ocasión.
+                </p>
+                <a href="catalogo.html" class="boton-nosotros">
+                    Explorar catálogo
+                </a>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script>
+        document.getElementById("anio-actual").textContent =
+            new Date().getFullYear();
+
+        const ContadorCarrito = document.getElementById("contador-carrito");
+        const Carrito = JSON.parse(localStorage.getItem("Carrito")) || [];
+
+        ContadorCarrito.textContent = Carrito.reduce(
+            (Total, Producto) => Total + Producto.cantidad,
+            0
+        );
+    </script>
+
+</body>
+</html>

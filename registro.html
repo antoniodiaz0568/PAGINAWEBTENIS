@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="login.html" class="icono-accion">Iniciar sesión</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-compra">
+        <h1 class="titulo-pagina-compra">Crear una cuenta</h1>
+
+        <section class="formulario-compra">
+            <form id="formulario-registro">
+
+                <div class="seccion-formulario-compra">
+                    <h2>Datos personales</h2>
+
+                    <div class="campos-compra">
+
+                        <div class="campo-compra">
+                            <label for="nombre-usuario">Nombre completo</label>
+                            <input type="text" id="nombre-usuario" required>
+                        </div>
+
+                        <div class="campo-compra">
+                            <label for="correo-usuario">Correo electrónico</label>
+                            <input type="email" id="correo-usuario" required>
+                        </div>
+
+                        <div class="campo-compra">
+                            <label for="telefono-usuario">Teléfono</label>
+                            <input type="tel" id="telefono-usuario" required>
+                        </div>
+
+                        <div class="campo-compra">
+                            <label for="contrasena-usuario">Contraseña</label>
+                            <input type="password" id="contrasena-usuario" required>
+                        </div>
+
+                        <div class="campo-compra">
+                            <label for="confirmar-contrasena">Confirmar contraseña</label>
+                            <input type="password" id="confirmar-contrasena" required>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button type="submit" class="boton-principal">
+                    Crear cuenta
+                </button>
+
+                <p id="mensaje-registro"></p>
+
+                <p>
+                    ¿Ya tienes una cuenta?
+                    <a href="login.html">Inicia sesión</a>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script src="js/registro.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="registro.html" class="icono-accion">Crear cuenta</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main class="pagina-compra">
+        <h1 class="titulo-pagina-compra">Iniciar sesión</h1>
+
+        <section class="formulario-compra">
+
+            <form id="formulario-login">
+
+                <div class="seccion-formulario-compra">
+                    <h2>Accede a tu cuenta</h2>
+
+                    <div class="campos-compra">
+
+                        <div class="campo-compra">
+                            <label for="correo-login">Correo electrónico</label>
+                            <input type="text" id="correo-login" required>
+                        </div>
+
+                        <div class="campo-compra">
+                            <label for="contrasena-login">Contraseña</label>
+                            <input type="password" id="contrasena-login" required>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button type="submit" class="boton-principal">
+                    Iniciar sesión
+                </button>
+
+                <p id="mensaje-login"></p>
+
+                <p>
+                    ¿Todavía no tienes una cuenta?
+                    <a href="registro.html">Regístrate aquí</a>
+                </p>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script src="js/login.js"></script>
+
+</body>
+</html>

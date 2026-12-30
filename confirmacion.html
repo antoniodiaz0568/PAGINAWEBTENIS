@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido confirmado | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <div class="barra-anuncio">
+        <p>ROYAL SNEAKERS | Encuentra tu estilo</p>
+    </div>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="catalogo.html?categoria=ofertas">Ofertas</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+            <a href="index.html#nosotros">Nosotros</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="login.html" class="icono-accion" id="enlace-cuenta">Iniciar sesión</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="pagina-confirmacion">
+
+        <section class="tarjeta-confirmacion">
+
+            <div class="icono-confirmacion">
+                ✓
+            </div>
+
+            <h1>¡Gracias por tu compra!</h1>
+
+            <p class="mensaje-confirmacion">
+                Tu pedido ha sido registrado correctamente.
+            </p>
+
+            <div class="numero-pedido">
+                <span>Número de pedido</span>
+                <strong id="numero-pedido">RS-000000</strong>
+                <p id="fecha-pedido"></p>
+            </div>
+
+            <div class="informacion-pedido">
+
+                <h2>Detalles de tu pedido</h2>
+
+                <div id="productos-confirmacion"></div>
+
+                <div class="detalle-resumen">
+                    <span>Cantidad de productos:</span>
+                    <strong id="cantidad-confirmacion">0</strong>
+                </div>
+
+                <div class="total-carrito">
+                    <span>Total pagado:</span>
+                    <strong id="total-confirmacion">$0.00</strong>
+                </div>
+
+                <div class="datos-cliente-confirmacion">
+                    <h2>Datos de entrega</h2>
+
+                    <p id="nombre-confirmacion"></p>
+                    <p id="correo-confirmacion"></p>
+                    <p id="telefono-confirmacion"></p>
+                    <p id="direccion-confirmacion"></p>
+                    <p id="metodo-confirmacion"></p>
+                </div>
+
+            </div>
+
+            <div class="acciones-confirmacion">
+
+                <a href="catalogo.html" class="boton-comprar">
+                    Seguir comprando
+                </a>
+
+                <a href="index.html" class="seguir-comprando">
+                    Volver al inicio
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/confirmacion.js"></script>
+
+</body>
+
+</html>

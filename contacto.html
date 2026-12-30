@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="pagina-contacto">
+
+        <section class="banner-contacto">
+            <div class="contenido-banner-contacto">
+                <span>ESTAMOS PARA AYUDARTE</span>
+                <h1>Contáctanos</h1>
+                <p>
+                    ¿Tienes alguna duda o necesitas ayuda?
+                    En ROYAL SNEAKERS queremos escucharte.
+                </p>
+            </div>
+        </section>
+
+        <section class="contenido-contacto">
+
+            <div class="introduccion-contacto">
+                <h2>¿Cómo podemos ayudarte?</h2>
+                <p>
+                    Envíanos tu consulta mediante el siguiente formulario.
+                    Nuestro objetivo es brindarte una buena atención y
+                    ayudarte con cualquier duda relacionada con nuestros productos.
+                </p>
+            </div>
+
+            <div class="contenedor-contacto">
+
+                <section class="formulario-contacto">
+
+                    <h2>Envíanos un mensaje</h2>
+
+                    <form id="formulario-contacto">
+
+                        <div class="campo-contacto">
+                            <label for="nombre-contacto">Nombre completo</label>
+                            <input
+                                type="text"
+                                id="nombre-contacto"
+                                placeholder="Escribe tu nombre"
+                                required
+                            >
+                        </div>
+
+                        <div class="campo-contacto">
+                            <label for="correo-contacto">Correo electrónico</label>
+                            <input
+                                type="email"
+                                id="correo-contacto"
+                                placeholder="ejemplo@correo.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="campo-contacto">
+                            <label for="asunto-contacto">Motivo de contacto</label>
+                            <select id="asunto-contacto" required>
+                                <option value="">Selecciona un motivo</option>
+                                <option value="Información de productos">Información de productos</option>
+                                <option value="Estado de mi pedido">Estado de mi pedido</option>
+                                <option value="Problemas con mi compra">Problemas con mi compra</option>
+                                <option value="Cambios y devoluciones">Cambios y devoluciones</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-contacto">
+                            <label for="mensaje-contacto">Mensaje</label>
+                            <textarea
+                                id="mensaje-contacto"
+                                rows="6"
+                                placeholder="Escribe aquí tu consulta..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="boton-contacto">
+                            Enviar mensaje
+                        </button>
+
+                    </form>
+
+                    <p id="respuesta-contacto"></p>
+
+                </section>
+
+                <aside class="informacion-contacto">
+
+                    <h2>Información de atención</h2>
+
+                    <div class="dato-contacto">
+                        <div class="icono-dato-contacto">✉</div>
+                        <div>
+                            <h3>Correo electrónico</h3>
+                            <p>Agrega aquí el correo de atención de tu tienda.</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <div class="icono-dato-contacto">☎</div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>Agrega aquí el número de contacto de tu tienda.</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <div class="icono-dato-contacto">◷</div>
+                        <div>
+                            <h3>Horario de atención</h3>
+                            <p>Consulta nuestros horarios de atención.</p>
+                        </div>
+                    </div>
+
+                    <div class="mensaje-contacto">
+                        <h3>ROYAL SNEAKERS</h3>
+                        <p>
+                            Tu estilo comienza con el par de tenis adecuado.
+                            Estamos aquí para ayudarte a encontrarlo.
+                        </p>
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script>
+        document.getElementById("anio-actual").textContent =
+            new Date().getFullYear();
+
+        const ContadorCarrito = document.getElementById("contador-carrito");
+        const Carrito = JSON.parse(localStorage.getItem("Carrito")) || [];
+
+        ContadorCarrito.textContent = Carrito.reduce(
+            (Total, Producto) => Total + Producto.cantidad,
+            0
+        );
+    </script>
+
+</body>
+</html>

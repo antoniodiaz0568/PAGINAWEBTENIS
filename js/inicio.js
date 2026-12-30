@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", function () {
     const botonMenu = document.getElementById("botonMenu");
     const navegacion = document.getElementById("navegacion");
@@ -7,6 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const mensajeBusqueda = document.getElementById("mensajeBusqueda");
     const contadorCarrito = document.getElementById("contadorCarrito");
     const anioActual = document.getElementById("anioActual");
+    const enlaceCuenta = document.getElementById("enlace-cuenta");
 
     if (anioActual) {
         anioActual.textContent = new Date().getFullYear();
@@ -27,9 +29,30 @@ document.addEventListener("DOMContentLoaded", function () {
             0
         );
 
-        contadorCarrito.textContent = Total;
+        if (contadorCarrito) {
+            contadorCarrito.textContent = Total;
+        }
     }
+
     actualizarContadorCarrito();
+
+    function actualizarEnlaceCuenta() {
+        const Sesion = JSON.parse(localStorage.getItem("SesionUsuario"));
+
+        if (enlaceCuenta) {
+            if (Sesion) {
+                enlaceCuenta.href = "cuenta.html";
+                enlaceCuenta.setAttribute("aria-label", "Mi cuenta");
+                enlaceCuenta.setAttribute("title", "Mi cuenta");
+            } else {
+                enlaceCuenta.href = "login.html";
+                enlaceCuenta.setAttribute("aria-label", "Iniciar sesión");
+                enlaceCuenta.setAttribute("title", "Iniciar sesión");
+            }
+        }
+    }
+
+    actualizarEnlaceCuenta();
 
     if (formularioBusqueda && campoBusqueda && rejillaProductos) {
         formularioBusqueda.addEventListener("submit", function (evento) {

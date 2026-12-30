@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguimiento de pedido | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="contenedor-seguimiento">
+
+        <section class="banner-mi-cuenta">
+
+            <div>
+                <h1>Seguimiento de pedido</h1>
+                <p>Consulta el estado actual de tu compra.</p>
+            </div>
+
+        </section>
+
+        <section class="tarjeta-busqueda-pedido">
+
+            <h2>¿Dónde está mi pedido?</h2>
+
+            <p>
+                Ingresa tu número de pedido para consultar su estado.
+            </p>
+
+            <div class="formulario-busqueda-pedido">
+
+                <input
+                    type="text"
+                    id="numero-pedido"
+                    placeholder="Ejemplo: RS-12345678"
+                >
+
+                <button type="button" id="buscar-pedido">
+                    Consultar pedido
+                </button>
+
+            </div>
+
+            <p id="mensaje-busqueda-pedido"></p>
+
+        </section>
+
+        <section id="resultado-seguimiento" style="display: none;">
+
+            <div class="tarjeta-datos-seguimiento">
+
+                <h2>Información del pedido</h2>
+
+                <div id="datos-pedido-seguimiento"></div>
+
+            </div>
+
+            <div class="tarjeta-progreso-pedido">
+
+                <h2>Estado de tu pedido</h2>
+
+                <div id="progreso-pedido"></div>
+
+            </div>
+
+            <div class="tarjeta-historial-estados">
+
+                <h2>Historial de actualizaciones</h2>
+
+                <div id="historial-estados-pedido"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script src="js/seguimiento.js"></script>
+
+</body>
+</html>

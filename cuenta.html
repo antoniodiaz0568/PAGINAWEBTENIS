@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta | ROYAL SNEAKERS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo-royal-sneakers-azul.png" alt="ROYAL SNEAKERS">
+        </a>
+
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Tenis</a>
+            <a href="catalogo.html?categoria=hombre">Hombre</a>
+            <a href="catalogo.html?categoria=mujer">Mujer</a>
+            <a href="seguimiento.html">Seguimiento de pedidos</a>
+        </nav>
+
+        <div class="acciones-encabezado">
+            <a href="catalogo.html" class="icono-accion">Buscar</a>
+            <a href="carrito.html" class="icono-accion">
+                Carrito (<span id="contador-carrito">0</span>)
+            </a>
+        </div>
+
+    </header>
+
+    <main class="contenedor-mi-cuenta">
+
+        <section class="banner-mi-cuenta">
+
+            <div>
+                <h1>Mi cuenta</h1>
+                <p>Administra tu información y consulta tus compras.</p>
+            </div>
+
+        </section>
+
+        <div class="contenido-mi-cuenta">
+
+            <aside class="menu-cuenta">
+
+                <div class="perfil-cuenta">
+
+                    <div class="icono-perfil">
+                        <span>👤</span>
+                    </div>
+
+                    <p>Bienvenido a</p>
+                    <h2 id="nombre-perfil">Mi cuenta</h2>
+
+                </div>
+
+                <nav class="opciones-cuenta">
+
+                    <a href="#informacion-cuenta" class="opcion-cuenta activa" data-seccion="informacion-cuenta">
+                        <span>👤</span>
+                        Mis datos
+                    </a>
+
+                    <a href="#historial-pedidos" class="opcion-cuenta" data-seccion="historial-pedidos">
+                        <span>🛍️</span>
+                        Mis pedidos
+                    </a>
+
+                    <a href="#seguridad-cuenta" class="opcion-cuenta" data-seccion="seguridad-cuenta">
+                        <span>🔒</span>
+                        Seguridad
+                    </a>
+
+                    <button type="button" id="cerrar-sesion" class="opcion-cuenta cerrar-cuenta">
+                        <span>↪</span>
+                        Cerrar sesión
+                    </button>
+
+                </nav>
+
+                <div class="anuncio-cuenta">
+                    <h3>ROYAL SNEAKERS</h3>
+                    <p>Encuentra tu estilo.</p>
+                    <a href="catalogo.html">Explorar catálogo</a>
+                </div>
+
+            </aside>
+
+            <div class="panel-cuenta">
+
+                <section class="tarjeta-informacion seccion-cuenta" id="informacion-cuenta">
+
+                    <div class="titulo-seccion-cuenta">
+                        <div>
+                            <span class="icono-titulo-cuenta">👤</span>
+                            <h2>Información de tu cuenta</h2>
+                        </div>
+                        <button type="button" id="editar-informacion" class="boton-editar-cuenta">
+                            ✏️ Editar información
+                        </button>
+                    </div>
+
+                    <div class="datos-cuenta">
+
+                        <div class="dato-cuenta">
+                            <label>Nombre completo</label>
+                            <p id="nombre-cuenta"></p>
+                        </div>
+
+                        <div class="dato-cuenta">
+                            <label>Correo electrónico</label>
+                            <p id="correo-cuenta"></p>
+                        </div>
+
+                        <div class="dato-cuenta">
+                            <label>Teléfono</label>
+                            <p id="telefono-cuenta"></p>
+                        </div>
+
+                    </div>
+
+                    <div id="formulario-edicion-cuenta" class="formulario-edicion-cuenta" style="display: none;">
+
+                        <h3>Actualizar información personal</h3>
+
+                        <div class="campo-edicion-cuenta">
+                            <label for="editar-nombre">Nombre completo</label>
+                            <input type="text" id="editar-nombre" required>
+                        </div>
+
+                        <div class="campo-edicion-cuenta">
+                            <label for="editar-telefono">Teléfono</label>
+                            <input type="tel" id="editar-telefono" required>
+                        </div>
+
+                        <div class="acciones-edicion-cuenta">
+                            <button type="button" id="guardar-informacion" class="boton-principal">
+                                Guardar cambios
+                            </button>
+
+                            <button type="button" id="cancelar-edicion" class="boton-cancelar-cuenta">
+                                Cancelar
+                            </button>
+                        </div>
+
+                        <p id="mensaje-edicion-cuenta"></p>
+
+                    </div>
+
+                </section>
+
+                <section class="tarjeta-informacion tarjeta-contrasena seccion-cuenta" id="seguridad-cuenta" style="display: none;">
+
+                    <div class="titulo-seccion-cuenta">
+                        <div>
+                            <span class="icono-titulo-cuenta">🔒</span>
+                            <h2>Seguridad de la cuenta</h2>
+                        </div>
+                    </div>
+
+                    <button type="button" id="mostrar-cambio-contrasena" class="boton-editar-cuenta">
+                        Cambiar contraseña
+                    </button>
+
+                    <div id="formulario-cambio-contrasena" class="formulario-edicion-cuenta" style="display: none;">
+
+                        <div class="campo-edicion-cuenta">
+                            <label for="contrasena-actual">Contraseña actual</label>
+                            <input type="password" id="contrasena-actual">
+                        </div>
+
+                        <div class="campo-edicion-cuenta">
+                            <label for="nueva-contrasena">Nueva contraseña</label>
+                            <input type="password" id="nueva-contrasena">
+                        </div>
+
+                        <div class="campo-edicion-cuenta">
+                            <label for="confirmar-nueva-contrasena">Confirmar nueva contraseña</label>
+                            <input type="password" id="confirmar-nueva-contrasena">
+                        </div>
+
+                        <div class="acciones-edicion-cuenta">
+
+                            <button type="button" id="guardar-contrasena" class="boton-principal">
+                                Guardar contraseña
+                            </button>
+
+                            <button type="button" id="cancelar-contrasena" class="boton-cancelar-cuenta">
+                                Cancelar
+                            </button>
+
+                        </div>
+
+                        <p id="mensaje-contrasena"></p>
+
+                    </div>
+
+                </section>
+
+                <a href="admin-pedidos.html" class="opcion-cuenta" id="acceso-administracion" style="display: none;">
+                    <span>Panel de administración</span>
+                </a>
+
+                <a href="admin-productos.html" class="opcion-cuenta" id="acceso-productos" style="display: none;">
+                    <span>Administrar productos</span>
+                </a>
+
+                <section class="tarjeta-historial historial-compras seccion-cuenta" id="historial-pedidos" style="display: none;">
+
+                    <div class="encabezado-historial">
+                        <h2>🛍️ Historial de compras</h2>
+                    </div>
+
+                    <div id="historial-pedidos">
+
+                        <p class="mensaje-vacio">
+                            Cargando historial de compras...
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>© <span id="anio-actual"></span> ROYAL SNEAKERS</p>
+    </footer>
+
+    <script src="js/cuenta.js"></script>
+
+</body>
+</html>
